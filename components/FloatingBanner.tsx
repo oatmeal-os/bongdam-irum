@@ -12,7 +12,7 @@ export default function FloatingBanner() {
       <div className="hidden md:flex fixed right-4 top-1/2 -translate-y-1/2 z-40 flex-col items-center gap-2">
         {/* dia 로고 */}
         <div className="bg-white rounded-xl shadow-md p-2 flex items-center justify-center">
-          <Image src="/about/dia.png" alt="투석전문의" width={64} height={64} className="object-contain" />
+          <Image src="/about/dia.png" alt="투석전문의" width={64} height={64} className="object-contain" style={{ height: "auto" }} />
         </div>
 
         {/* 네이버 지도 */}

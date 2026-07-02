@@ -2,7 +2,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { Phone, MapPin, ChevronRight, Stethoscope, Heart, Droplets, Activity } from "lucide-react";
 import KakaoMap from "@/components/KakaoMap";
-import NoticePopup from "@/components/NoticePopup";
 import { getAllNotices } from "@/lib/notices";
 
 const services = [
@@ -49,7 +48,6 @@ export default function Home() {
   const notices = getAllNotices().slice(0, 3);
   return (
     <div>
-      <NoticePopup />
       {/* 히어로 배너 */}
       <section
         className="relative text-white py-28 px-4"
@@ -142,8 +140,8 @@ export default function Home() {
                   <td colSpan={2} className="pt-2 pb-1 text-[#1565C0] font-bold text-xs tracking-wide">외래진료</td>
                 </tr>
                 {[
-                  { day: "월·수·금", time: "09:30 ~ 18:00" },
-                  { day: "화·목·토", time: "09:30 ~ 13:00" },
+                  { day: "월·화·수·금", time: "09:15 ~ 18:00" },
+                  { day: "목·토", time: "09:15 ~ 13:00" },
                 ].map((row) => (
                   <tr key={row.day} className="border-t border-blue-100">
                     <td className="py-2.5 text-gray-600 font-medium w-36">{row.day}</td>
@@ -224,6 +222,7 @@ export default function Home() {
                       width={120}
                       height={60}
                       className="object-contain max-h-14"
+                      style={{ width: "auto" }}
                     />
                   </div>
                 ))
