@@ -400,3 +400,4 @@ html:not(.home) header:not(.solid):not(.open) .logoslot img{filter:brightness(0)
 /* 협력병원: 위아래 여백 절반, 화면 높이만큼 늘리지 않음 */
 .home body>section#partners{min-height:0;padding-block:clamp(32px,4.500vw,70px);scroll-snap-align:none}
 #partners .partners{margin-top:28px}
+.kmap .map{min-height:0}/* 약도용 .map 높이가 카카오 지도에 적용되지 않게 */
